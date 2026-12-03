@@ -1,0 +1,33 @@
+{
+  "tempoAteAparecer": 3,
+  "intervaloMinutos": 15,
+  "tempoPorFraseSegundos": 10,
+  "botaoOferta": "Ver oferta",
+  "botaoQr": "Ampliar QR",
+  "estilo": {
+    "fonte": "montserrat",
+    "negrito": true,
+    "corFundo": "#1F3A5F",
+    "corTexto": "#FFFFFF",
+    "corDestaque": "#FFB347",
+    "corBotao": "#C4710F",
+    "corTextoBotao": "#FFFFFF",
+    "corBorda": "#FFFFFF"
+  },
+  "frases": [
+    {
+      "destaque": "ATENÇÃO",
+      "texto": "Veja as novas promoções no aplicativo Clube de compras.",
+      "qr": "https://proeletronic.com.br"
+    },
+    {
+      "texto": "Descontos exclusivos para clientes PRO.",
+      "qr": "https://proeletronic.com.br"
+    },
+    {
+      "destaque": "NOVIDADE",
+      "texto": "Confira as ofertas da semana no Clube de compras.",
+      "qr": "https://proeletronic.com.br"
+    }
+  ]
+}
