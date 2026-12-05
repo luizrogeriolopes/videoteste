@@ -1,6 +1,7 @@
 {
+  "ativo": true,
   "tempoAteAparecer": 3,
-  "intervaloMinutos": 15,
+  "intervaloMinutos": 5,
   "tempoPorFraseSegundos": 10,
   "botaoOferta": "Ver oferta",
   "botaoQr": "Ampliar QR",
@@ -25,9 +26,17 @@
       "qr": "https://proeletronic.com.br"
     },
     {
-      "destaque": "NOVIDADE",
-      "texto": "Confira as ofertas da semana no Clube de compras.",
-      "qr": "https://proeletronic.com.br"
+      "destaque": "OFERTA ESPECIAL",
+      "texto": "Confira a oferta da semana \"Projetor PROJ-100\"",
+      "qr": "https://loja.proeletronic.com.br/produtos/proj-1000/",
+      "imagem": "https://luizrogeriolopes.github.io/videoteste/projetor.png",
+      "segundos": 20
+    },
+    {
+      "texto": "Confira a oferta da semana \"KIT DTV+\"",
+      "qr": "https://loja.proeletronic.com.br/produtos/prodtv-1000/",
+      "imagem": "https://luizrogeriolopes.github.io/videoteste/dtv.png",
+      "segundos": 20
     }
   ]
 }

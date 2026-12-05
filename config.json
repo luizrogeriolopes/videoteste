@@ -5,18 +5,6 @@
   },
   "videos": [
     {
-      "url": "https://luizrogeriolopes.github.io/videoteste/video10.mp4"
-    },
-    {
-      "url": "https://luizrogeriolopes.github.io/videoteste/video11.mp4"
-    },
-    {
-      "url": "https://luizrogeriolopes.github.io/videoteste/video12.mp4"
-    },
-    {
-      "url": "https://luizrogeriolopes.github.io/videoteste/video13.mp4"
-    },
-    {
       "url": "https://luizrogeriolopes.github.io/videoteste/video5.mp4"
     },
     {
@@ -30,6 +18,18 @@
     },
     {
       "url": "https://luizrogeriolopes.github.io/videoteste/video9.mp4"
+    },
+    {
+      "url": "https://luizrogeriolopes.github.io/videoteste/video10.mp4"
+    },
+    {
+      "url": "https://luizrogeriolopes.github.io/videoteste/video11.mp4"
+    },
+    {
+      "url": "https://luizrogeriolopes.github.io/videoteste/video12.mp4"
+    },
+    {
+      "url": "https://luizrogeriolopes.github.io/videoteste/video13.mp4"
     }
   ]
 }
